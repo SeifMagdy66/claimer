@@ -1,4 +1,4 @@
-# Pollion Job Claimer
+# <img src="docs/images/claimer.svg" alt="" width="36" height="36" align="middle"> Claimer
 
 **A private operations agent for translation offers — built and owned by Seif Elden Magdy.**
 
@@ -6,17 +6,17 @@
 ![Deployment](https://img.shields.io/badge/Deployment-Self--hosted-506175)
 ![Implementation](https://img.shields.io/badge/Source-Private-1f6feb)
 
-Pollion connects an authorized mailbox to guarded portal workflows, attempts to accept available translation offers, checks the resulting assignment, and reports the outcome in a private dashboard.
+Claimer connects an authorized mailbox to portal workflows, attempts to accept available translation offers, verifies the resulting assignment, and reports the outcome in a private dashboard.
 
 This repository is a **public project overview**. The implementation is maintained in a separate private repository. No runnable agent code, client data, credentials, portal sessions or production recordings are published here.
 
-## Agent Console · version 12
+## Dashboard
 
-The overview shows how many offers arrived today and whether the agent verified a claim, found an existing assignment or flagged an offer for review. Each of the four cards has its own icon on desktop and mobile. Operators can open individual offers and review attempt recordings.
+The overview shows offer outcomes, mailbox health, and the clients that send the most offers. Administrators can see the recorded value of verified claims by currency and open the value and source for each task.
 
-![Demo dashboard showing 20 verified bot claims, 12 manual assignments, one offer needing review and Watch video buttons in the Evidence column](docs/images/agent-console-v12.png)
+![Claimer demo dashboard showing offer outcomes, a PO value card, and a bar chart ranking clients by offers](docs/images/claimer-overview.png)
 
-*This screenshot uses fictional offers. “Watch video” shows where operators can open an attempt recording in the private console.*
+*The screenshot uses fictional offers and amounts.*
 
 ## What it does
 
